@@ -5,27 +5,40 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>개인정보 처리방침 | 모두의 족보</title>
 <style>
-:root{--bg:#faf7f0;--card:#fff;--ink:#1f1d1a;--muted:#5a554d;--line:#d9d3c7;--link:#2e4a6b;--seal:#a63a2a;--note:#8a5a00}
-@media(prefers-color-scheme:dark){:root{--bg:#171614;--card:#22201d;--ink:#ede8df;--muted:#b5aea3;--line:#3a3733;--link:#9db8d9;--seal:#e89a8a;--note:#e0b45c}}
+:root{--bg:#f2f3f7;--card:#fff;--ink:#14171c;--muted:#5a616c;--line:#e4e6eb;--link:#0a57c2;--hero:#0f4fa8;--onhero:#fff;--note:#8a5a00}
+@media(prefers-color-scheme:dark){:root{--bg:#101216;--card:#1b1e24;--ink:#e8ebf0;--muted:#a9b0bc;--line:#30343c;--link:#8db8f5;--hero:#173a6b;--onhero:#e8eef8;--note:#e0b45c}}
 *{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
 header,main,footer{max-width:680px;margin:0 auto;padding:0 20px}
 header{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding-top:20px;padding-bottom:16px;border-bottom:1px solid var(--line)}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--ink);text-decoration:none}
-.seal{display:grid;place-items:center;width:30px;height:30px;border:2px solid var(--seal);border-radius:5px;color:var(--seal);font:700 17px/1 "Noto Serif KR","AppleMyungjo",serif}
+.seal{display:grid;place-items:center;width:32px;height:32px;border-radius:6px;background:var(--hero);color:var(--onhero);font:700 18px/1 "Noto Serif KR","AppleMyungjo",serif}
 nav{display:flex;flex-wrap:wrap;gap:4px 18px}
 nav a{padding:6px 0;font-size:16px;color:var(--muted);text-decoration:none}
 nav a[aria-current]{color:var(--ink);font-weight:700}
 a{color:var(--link)}
 h1{margin:36px 0 12px;font-size:28px;line-height:1.35;text-wrap:balance}
-h2{margin:36px 0 8px;font-size:20px;line-height:1.4}
+h2{margin:36px 0 10px;font-size:20px;line-height:1.4;scroll-margin-top:16px}
 p,ul,ol{margin:0 0 12px}
 ul,ol{padding-left:22px}
 li{margin-bottom:6px}
 li ol{margin:6px 0 0}
 .lead{font-size:18px;color:var(--muted)}
-table{width:100%;border-collapse:collapse;background:var(--card)}
-th,td{padding:12px;border:1px solid var(--line);text-align:left;vertical-align:top}
+.date{color:var(--muted);font-size:16px}
+.summary{list-style:none;margin:20px 0;padding:10px 20px;border-radius:20px;background:var(--hero);color:var(--onhero);font-weight:600}
+.summary li{display:flex;gap:12px;margin:0;padding:9px 0}
+.summary li::before{content:"✓"}
+.jump{gap:8px}
+.jump a{padding:9px 16px;border-radius:999px;background:var(--card);color:var(--link)}
+.card{border-radius:16px;background:var(--card);overflow:hidden}
+.card p{margin:0 0 0 18px;padding:14px 18px 14px 0;color:var(--muted)}
+.card p:only-child,.card p:not(:has(b)){color:var(--ink)}
+.card p+p{border-top:1px solid var(--line)}
+.card b{color:var(--ink)}
+table{width:100%;border-collapse:collapse;border-radius:16px;background:var(--card);overflow:hidden}
+th,td{padding:14px 18px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{font-size:16px;color:var(--muted)}
 td:first-child{width:46%}
 aside{margin-top:24px;padding:14px 16px;border:1px solid var(--note);border-radius:12px;color:var(--note)}
@@ -40,72 +53,74 @@ footer{margin-top:48px;padding-top:16px;padding-bottom:40px;border-top:1px solid
 
 <h1>개인정보 처리방침</h1>
 <p class="lead">모두의 족보(이하 "앱")이 어떤 정보를 왜 쓰고 언제 지우는지 알려 드립니다.</p>
-<p>시행일 2027년 1월 1일</p>
-<h2>처리 목적</h2>
-<p>문중 족보를 기록하고 회원끼리 보는 것, 회원 계정 관리, 보안을 위해 처리합니다.</p>
-<h2>처리 항목</h2>
-<p>가입자: 이메일, 표시 이름, 로그인 수단이 준 프로필 사진 주소, 로그인 수단 식별자, 접속·보안 기록.</p>
-<p>문중마다 마지막으로 접속한 날과 그때 쓴 앱의 버전: 하나씩만 두고, 시각과 본 내용은 남기지 않습니다. 그 문중의 대표와 관리자에게 접속한 날과 이전 버전을 쓰는지가 보입니다.</p>
-<p>휴대폰 알림을 켠 가입자: 알림을 보낼 기기를 구분하는 번호와 기기 종류(아이폰·안드로이드).</p>
-<p>가입 신청과 초대: 신청하면서 적은 이름·이메일·설명, 초대하면서 적은 이메일(선택).</p>
-<p>신고와 개인정보 요청: 요청한 내용과 처리 결과.</p>
-<p>문중 공지: 대표와 관리자가 쓴 글과 모임 날짜·장소, 회원이 누른 참석 여부. 문중 회원에게 보입니다. 누가 읽었는지는 남기지 않습니다.</p>
-<p>앱에서 오류가 났을 때: 오류의 종류와 앱 안의 위치, 화면의 종류, 앱 버전, 기기 종류(아이폰·안드로이드). 누구의 오류인지와 입력한 내용은 모으지 않습니다.</p>
-<p>엑셀로 가져온 족보: 파일에서 읽은 칸의 글.</p>
-<p>족보 인물: 이름, 성별, 세대, 가족 관계, 출생 연도, 생몰 기록, 묘소, 사진. 소개 글은 본인 동의가 있을 때만 공개합니다. 정확한 생년월일과 사진은 문중 설정에 따라 문중 회원에게 보이고 본인이 숨길 수 있으며, 만 14세 미만은 보호자가 동의한 경우에만 공개합니다.</p>
+<p class="date">시행일 2027년 1월 1일</p>
+<ul class="summary"><li>족보는 같은 문중 회원에게만 보입니다</li><li>생일과 사진은 언제든 숨길 수 있습니다</li><li>주민번호, 정확한 주소는 받지 않습니다</li><li>광고나 이용 분석 도구가 없습니다</li></ul>
+<nav class="jump" aria-label="항목"><a href="#s0">처리 목적</a><a href="#s1">처리 항목</a><a href="#s2">처리 근거</a><a href="#s3">보유 기간</a><a href="#s4">제3자 제공</a><a href="#s5">처리 위탁</a><a href="#s6">로그인과 초대장</a><a href="#s7">국외 이전</a><a href="#s8">정보주체의 권리</a><a href="#s9">만 14세 미만 아동</a><a href="#s10">파기</a><a href="#s11">안전성 확보 조치</a><a href="#s12">개인정보 보호책임자</a><a href="#s13">도움을 받을 수 있는 곳</a></nav>
+<h2 id="s0">처리 목적</h2>
+<div class="card"><p>문중 족보를 기록하고 회원끼리 보는 것, 회원 계정 관리, 보안을 위해 처리합니다.</p></div>
+<h2 id="s1">처리 항목</h2>
+<div class="card"><p><b>가입자</b><br>이메일, 표시 이름, 로그인 수단이 준 프로필 사진 주소, 로그인 수단 식별자, 접속·보안 기록.</p>
+<p><b>문중마다 마지막으로 접속한 날과 그때 쓴 앱의 버전</b><br>하나씩만 두고, 시각과 본 내용은 남기지 않습니다. 그 문중의 대표와 관리자에게 접속한 날과 이전 버전을 쓰는지가 보입니다.</p>
+<p><b>휴대폰 알림을 켠 가입자</b><br>알림을 보낼 기기를 구분하는 번호와 기기 종류(아이폰·안드로이드).</p>
+<p><b>가입 신청과 초대</b><br>신청하면서 적은 이름·이메일·설명, 초대하면서 적은 이메일(선택).</p>
+<p><b>신고와 개인정보 요청</b><br>요청한 내용과 처리 결과.</p>
+<p><b>문중 공지</b><br>대표와 관리자가 쓴 글과 모임 날짜·장소, 회원이 누른 참석 여부. 문중 회원에게 보입니다. 누가 읽었는지는 남기지 않습니다.</p>
+<p><b>앱에서 오류가 났을 때</b><br>오류의 종류와 앱 안의 위치, 화면의 종류, 앱 버전, 기기 종류(아이폰·안드로이드). 누구의 오류인지와 입력한 내용은 모으지 않습니다.</p>
+<p><b>엑셀로 가져온 족보</b><br>파일에서 읽은 칸의 글.</p>
+<p><b>족보 인물</b><br>이름, 성별, 세대, 가족 관계, 출생 연도, 생몰 기록, 묘소, 사진. 소개 글은 본인 동의가 있을 때만 공개합니다. 정확한 생년월일과 사진은 문중 설정에 따라 문중 회원에게 보이고 본인이 숨길 수 있으며, 만 14세 미만은 보호자가 동의한 경우에만 공개합니다.</p>
 <p>사진에 든 찍은 곳·시각 같은 숨은 정보는 지우고 저장합니다.</p>
-<p>주민등록번호, 정확한 주소는 받지 않습니다. 광고나 이용 분석 도구도 넣지 않았습니다.</p>
-<h2>처리 근거</h2>
-<p>가입한 분과 약속한 서비스를 제공하기 위해(개인정보 보호법 제15조 제1항 제4호): 계정 정보, 가입 신청과 초대, 문중 공지와 참석 여부, 신고와 개인정보 요청.</p>
-<p>정당한 이익을 위해(같은 항 제6호): 접속·보안 기록과 앱 오류 기록, 회원 관리를 위한 마지막 접속일과 앱 버전, 문중이 기록하는 족보 인물의 정보. 족보에 실린 분은 가입하지 않았어도 아래의 권리를 똑같이 쓸 수 있습니다.</p>
-<p>동의를 받아: 소개 글, 만 14세 미만의 정확한 생년월일과 사진, 휴대폰 알림. 동의하지 않아도 족보를 보는 데는 제한이 없습니다.</p>
-<h2>보유 기간</h2>
-<p>계정 정보와 접속 기록(인터넷 주소, 기기 종류): 탈퇴하면 바로 지웁니다. 접속 기록은 로그아웃할 때도 지웁니다.</p>
-<p>마지막 접속일과 그때 쓴 앱의 버전: 그 문중에서 나가거나 탈퇴하면 바로 지웁니다.</p>
-<p>공지: 지우거나 문중이 없어질 때까지 남습니다. 참석 여부는 그 문중에서 나가거나 탈퇴하면 바로 지웁니다.</p>
-<p>족보 기록: 문중이 있는 동안 남습니다. 탈퇴해도 문중의 기록으로 남습니다.</p>
-<p>족보를 고친 기록과 버전, 엑셀에서 읽은 글: 문중이 있는 동안 남으며 고치기 전 내용이 들어 있습니다. 엑셀 파일은 가져오기가 끝나면 지웁니다.</p>
-<p>내가 한 작업 기록: 탈퇴하면 이름 없이 가명 식별자로 남습니다.</p>
-<p>폐쇄한 문중: 회원은 볼 수 없고 30일 뒤 모든 자료를 지웁니다. 그 전에는 대표가 다시 열 수 있고, 지우기 7일 전에 회원에게 알립니다.</p>
-<p>회원이 대표 한 사람뿐인 문중: 대표가 문중을 삭제하거나 탈퇴하면 모든 자료를 바로 지웁니다.</p>
-<p>내린 사진: 30일 뒤 파일을 지웁니다.</p>
-<p>가입 신청에 적은 내용: 계정을 지울 때 함께 지웁니다. 처리가 끝난 신청과 초대의 이메일은 90일 뒤 지웁니다.</p>
-<p>알림 목록: 180일 뒤 지웁니다.</p>
-<p>알림을 보낼 기기 번호: 로그아웃하거나 계정을 지우거나 90일 동안 앱을 열지 않으면 지웁니다.</p>
-<p>앱 오류 기록: 다시 나지 않으면 90일 뒤 지웁니다.</p>
-<h2>제3자 제공</h2>
-<p>제3자에게 제공하지 않습니다.</p>
-<h2>처리 위탁</h2>
-<p>Supabase: 데이터베이스, 로그인, 사진 저장소를 맡깁니다. 자료는 서울 리전에 저장합니다.</p>
-<p>Google(FCM)·Apple(APNs): 휴대폰 알림을 보내는 일을 맡깁니다. 알림 문구에는 이름과 문중 이름을 넣지 않습니다.</p>
-<p>Apple(iCloud Drive): 서버가 고장 날 때를 대비한 전체 자료의 백업을 암호화해 운영자의 보관함에 둡니다. 여는 열쇠는 운영자만 가지고 있습니다.</p>
-<h2>로그인과 초대장</h2>
-<p>카카오·네이버·Google·Apple: 직접 고른 로그인 수단에서 본인 확인 결과를 받습니다. 네이버에서는 회원을 구분하는 값만 받습니다.</p>
-<p>카카오톡: 관리자가 카톡으로 초대장을 보내면 문중 이름과 초대장 번호가 카카오를 거쳐 받는 분에게 전달됩니다.</p>
-<h2>국외 이전</h2>
-<p>서비스를 제공하기 위한 처리 위탁과 보관이어서, 개인정보 보호법 제28조의8 제1항 제3호 가목에 따라 아래 내용을 알리고 이전합니다.</p>
+<p>주민등록번호, 정확한 주소는 받지 않습니다. 광고나 이용 분석 도구도 넣지 않았습니다.</p></div>
+<h2 id="s2">처리 근거</h2>
+<div class="card"><p>가입한 분과 약속한 서비스를 제공하기 위해(개인정보 보호법 제15조 제1항 제4호): 계정 정보, 가입 신청과 초대, 문중 공지와 참석 여부, 신고와 개인정보 요청.</p>
+<p><b>정당한 이익을 위해(같은 항 제6호)</b><br>접속·보안 기록과 앱 오류 기록, 회원 관리를 위한 마지막 접속일과 앱 버전, 문중이 기록하는 족보 인물의 정보. 족보에 실린 분은 가입하지 않았어도 아래의 권리를 똑같이 쓸 수 있습니다.</p>
+<p><b>동의를 받아</b><br>소개 글, 만 14세 미만의 정확한 생년월일과 사진, 휴대폰 알림. 동의하지 않아도 족보를 보는 데는 제한이 없습니다.</p></div>
+<h2 id="s3">보유 기간</h2>
+<div class="card"><p><b>계정 정보와 접속 기록(인터넷 주소, 기기 종류)</b><br>탈퇴하면 바로 지웁니다. 접속 기록은 로그아웃할 때도 지웁니다.</p>
+<p><b>마지막 접속일과 그때 쓴 앱의 버전</b><br>그 문중에서 나가거나 탈퇴하면 바로 지웁니다.</p>
+<p><b>공지</b><br>지우거나 문중이 없어질 때까지 남습니다. 참석 여부는 그 문중에서 나가거나 탈퇴하면 바로 지웁니다.</p>
+<p><b>족보 기록</b><br>문중이 있는 동안 남습니다. 탈퇴해도 문중의 기록으로 남습니다.</p>
+<p><b>족보를 고친 기록과 버전, 엑셀에서 읽은 글</b><br>문중이 있는 동안 남으며 고치기 전 내용이 들어 있습니다. 엑셀 파일은 가져오기가 끝나면 지웁니다.</p>
+<p><b>내가 한 작업 기록</b><br>탈퇴하면 이름 없이 가명 식별자로 남습니다.</p>
+<p><b>폐쇄한 문중</b><br>회원은 볼 수 없고 30일 뒤 모든 자료를 지웁니다. 그 전에는 대표가 다시 열 수 있고, 지우기 7일 전에 회원에게 알립니다.</p>
+<p><b>회원이 대표 한 사람뿐인 문중</b><br>대표가 문중을 삭제하거나 탈퇴하면 모든 자료를 바로 지웁니다.</p>
+<p><b>내린 사진</b><br>30일 뒤 파일을 지웁니다.</p>
+<p><b>가입 신청에 적은 내용</b><br>계정을 지울 때 함께 지웁니다. 처리가 끝난 신청과 초대의 이메일은 90일 뒤 지웁니다.</p>
+<p><b>알림 목록</b><br>180일 뒤 지웁니다.</p>
+<p><b>알림을 보낼 기기 번호</b><br>로그아웃하거나 계정을 지우거나 90일 동안 앱을 열지 않으면 지웁니다.</p>
+<p><b>앱 오류 기록</b><br>다시 나지 않으면 90일 뒤 지웁니다.</p></div>
+<h2 id="s4">제3자 제공</h2>
+<div class="card"><p>제3자에게 제공하지 않습니다.</p></div>
+<h2 id="s5">처리 위탁</h2>
+<div class="card"><p><b>Supabase</b><br>데이터베이스, 로그인, 사진 저장소를 맡깁니다. 자료는 서울 리전에 저장합니다.</p>
+<p><b>Google(FCM)·Apple(APNs)</b><br>휴대폰 알림을 보내는 일을 맡깁니다. 알림 문구에는 이름과 문중 이름을 넣지 않습니다.</p>
+<p><b>Apple(iCloud Drive)</b><br>서버가 고장 날 때를 대비한 전체 자료의 백업을 암호화해 운영자의 보관함에 둡니다. 여는 열쇠는 운영자만 가지고 있습니다.</p></div>
+<h2 id="s6">로그인과 초대장</h2>
+<div class="card"><p><b>카카오·네이버·Google·Apple</b><br>직접 고른 로그인 수단에서 본인 확인 결과를 받습니다. 네이버에서는 회원을 구분하는 값만 받습니다.</p>
+<p><b>카카오톡</b><br>관리자가 카톡으로 초대장을 보내면 문중 이름과 초대장 번호가 카카오를 거쳐 받는 분에게 전달됩니다.</p></div>
+<h2 id="s7">국외 이전</h2>
+<div class="card"><p>서비스를 제공하기 위한 처리 위탁과 보관이어서, 개인정보 보호법 제28조의8 제1항 제3호 가목에 따라 아래 내용을 알리고 이전합니다.</p>
 <p>Supabase Pte. Ltd.(싱가포르, privacy@supabase.com). 항목: 서버 운영 기록과 접속 기록, 기술 지원에 필요한 자료. 목적: 서버 운영·보안·기술 지원. 싱가포르와 이 회사의 직원이 있는 나라에서 다룰 수 있습니다. 기간: 위탁이 끝날 때까지.</p>
 <p>Google LLC(미국 등 Google 서버가 있는 나라, googlekrsupport@google.com). 항목: 알림을 보낼 기기를 구분하는 번호, 정해진 알림 문구. 목적: 휴대폰 알림. 기간: 지우기를 요청한 뒤 180일 안.</p>
 <p>Apple Inc.(미국, www.apple.com/kr/privacy/contact). 항목·목적: 아이폰과 아이패드의 휴대폰 알림으로 위와 같음. 기간: 알림을 전달할 때까지(길어도 30일).</p>
 <p>Apple Services Pte. Ltd.(싱가포르 등 Apple 서버가 있는 나라, www.apple.com/kr/privacy/contact). 항목: 암호화한 전체 자료의 백업. 목적: 고장에 대비한 보관. 기간: 최근 30일치와 달마다 하나씩 12개월치.</p>
-<p>시기와 방법: 앱을 쓰거나 알림을 보내거나 하루 한 번 백업할 때, 암호화한 통신으로 보냅니다.</p>
-<p>거부하는 방법: 휴대폰 알림은 앱의 알림 설정에서 끄면 보내지 않으며, 다른 기능은 그대로 쓸 수 있습니다. 서버 운영과 백업은 서비스에 꼭 필요해서, 원하지 않으면 계정을 지우거나 아래 책임자에게 요청해 주세요. 계정을 지우면 서비스를 쓸 수 없습니다.</p>
-<h2>정보주체의 권리</h2>
-<p>본인(만 14세 미만은 법정대리인)은 열람, 정정, 삭제, 처리정지, 비공개를 요청할 수 있습니다. 앱의 &quot;더보기 → 개인정보&quot; 또는 내 인물 화면의 공개 설정에서 요청합니다. 가입하지 않은 분도 아래 책임자에게 이메일로 요청할 수 있고, 내 정보를 누가 적었는지 물을 수 있습니다. 열람은 바로 보여 드리고, 나머지는 문중 대표나 담당자가 10일 안에 처리합니다. 문중에 처리할 사람이 없으면 운영자가 처리합니다. 늦어지거나 거부하면 사유와 이의제기 방법을 알려 드립니다.</p>
-<p>삭제 요청을 받아들이면 생일의 월·일, 사진, 소개 글을 지웁니다. 이름과 가족 관계는 족보 기록으로 남습니다.</p>
-<h2>만 14세 미만 아동</h2>
-<p>아동도 가입할 수 있지만, 법정대리인(부모 등)이 자기 계정에서 동의하기 전에는 문중에 들어갈 수 없습니다. 가입할 때 생년월일은 나이 확인에만 쓰고, 보호자 동의가 필요한 기간(만 14세가 되기 전날까지)만 저장합니다. 법정대리인은 언제든 동의를 철회할 수 있고, 철회하면 아동 계정은 모든 문중에서 나갑니다. 아동의 개인 항목은 보호자가 연결을 승인받고 동의한 경우에만 공개합니다.</p>
-<h2>파기</h2>
-<p>보유 기간이 지나거나 삭제 요청을 받아들이면 지체 없이 서버의 기록과 사진 파일을 지웁니다. 종이로는 보관하지 않습니다. 암호화한 백업은 최근 30일치와 달마다 하나씩 12개월치를 두고 지우므로 지운 자료도 그때까지 백업에 남을 수 있습니다. 백업으로 복구하더라도 삭제 요청을 다시 적용합니다.</p>
-<h2>안전성 확보 조치</h2>
-<p>접근 권한 분리, 행 단위 접근 통제, 중요한 작업의 재인증, 감사 기록, 전송 구간 암호화.</p>
-<h2>개인정보 보호책임자</h2>
-<p>허강윤<br>이메일 <a href="mailto:yuniheo@gmail.com">yuniheo@gmail.com</a></p>
-<h2>도움을 받을 수 있는 곳</h2>
-<p>개인정보 침해로 상담이나 분쟁 조정이 필요하면 아래 기관에 문의할 수 있습니다.</p>
-<p>개인정보분쟁조정위원회: 1833-6972 (www.kopico.go.kr)</p>
-<p>개인정보침해신고센터: 118 (privacy.kisa.or.kr)</p>
-<p>경찰청 사이버범죄 신고: 182 (ecrm.police.go.kr)</p>
+<p><b>시기와 방법</b><br>앱을 쓰거나 알림을 보내거나 하루 한 번 백업할 때, 암호화한 통신으로 보냅니다.</p>
+<p><b>거부하는 방법</b><br>휴대폰 알림은 앱의 알림 설정에서 끄면 보내지 않으며, 다른 기능은 그대로 쓸 수 있습니다. 서버 운영과 백업은 서비스에 꼭 필요해서, 원하지 않으면 계정을 지우거나 아래 책임자에게 요청해 주세요. 계정을 지우면 서비스를 쓸 수 없습니다.</p></div>
+<h2 id="s8">정보주체의 권리</h2>
+<div class="card"><p>본인(만 14세 미만은 법정대리인)은 열람, 정정, 삭제, 처리정지, 비공개를 요청할 수 있습니다. 앱의 &quot;더보기 → 개인정보&quot; 또는 내 인물 화면의 공개 설정에서 요청합니다. 가입하지 않은 분도 아래 책임자에게 이메일로 요청할 수 있고, 내 정보를 누가 적었는지 물을 수 있습니다. 열람은 바로 보여 드리고, 나머지는 문중 대표나 담당자가 10일 안에 처리합니다. 문중에 처리할 사람이 없으면 운영자가 처리합니다. 늦어지거나 거부하면 사유와 이의제기 방법을 알려 드립니다.</p>
+<p>삭제 요청을 받아들이면 생일의 월·일, 사진, 소개 글을 지웁니다. 이름과 가족 관계는 족보 기록으로 남습니다.</p></div>
+<h2 id="s9">만 14세 미만 아동</h2>
+<div class="card"><p>아동도 가입할 수 있지만, 법정대리인(부모 등)이 자기 계정에서 동의하기 전에는 문중에 들어갈 수 없습니다. 가입할 때 생년월일은 나이 확인에만 쓰고, 보호자 동의가 필요한 기간(만 14세가 되기 전날까지)만 저장합니다. 법정대리인은 언제든 동의를 철회할 수 있고, 철회하면 아동 계정은 모든 문중에서 나갑니다. 아동의 개인 항목은 보호자가 연결을 승인받고 동의한 경우에만 공개합니다.</p></div>
+<h2 id="s10">파기</h2>
+<div class="card"><p>보유 기간이 지나거나 삭제 요청을 받아들이면 지체 없이 서버의 기록과 사진 파일을 지웁니다. 종이로는 보관하지 않습니다. 암호화한 백업은 최근 30일치와 달마다 하나씩 12개월치를 두고 지우므로 지운 자료도 그때까지 백업에 남을 수 있습니다. 백업으로 복구하더라도 삭제 요청을 다시 적용합니다.</p></div>
+<h2 id="s11">안전성 확보 조치</h2>
+<div class="card"><p>접근 권한 분리, 행 단위 접근 통제, 중요한 작업의 재인증, 감사 기록, 전송 구간 암호화.</p></div>
+<h2 id="s12">개인정보 보호책임자</h2>
+<div class="card"><p>허강윤<br>이메일 <a href="mailto:yuniheo@gmail.com">yuniheo@gmail.com</a></p></div>
+<h2 id="s13">도움을 받을 수 있는 곳</h2>
+<div class="card"><p>개인정보 침해로 상담이나 분쟁 조정이 필요하면 아래 기관에 문의할 수 있습니다.</p>
+<p><b>개인정보분쟁조정위원회</b><br>1833-6972 (www.kopico.go.kr)</p>
+<p><b>개인정보침해신고센터</b><br>118 (privacy.kisa.or.kr)</p>
+<p><b>경찰청 사이버범죄 신고</b><br>182 (ecrm.police.go.kr)</p></div>
 
 </main>
 <footer><p>개발자 허강윤<br>이메일 <a href="mailto:yuniheo@gmail.com">yuniheo@gmail.com</a></p></footer>

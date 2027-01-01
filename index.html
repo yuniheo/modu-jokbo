@@ -5,27 +5,40 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>모두의 족보</title>
 <style>
-:root{--bg:#faf7f0;--card:#fff;--ink:#1f1d1a;--muted:#5a554d;--line:#d9d3c7;--link:#2e4a6b;--seal:#a63a2a;--note:#8a5a00}
-@media(prefers-color-scheme:dark){:root{--bg:#171614;--card:#22201d;--ink:#ede8df;--muted:#b5aea3;--line:#3a3733;--link:#9db8d9;--seal:#e89a8a;--note:#e0b45c}}
+:root{--bg:#f2f3f7;--card:#fff;--ink:#14171c;--muted:#5a616c;--line:#e4e6eb;--link:#0a57c2;--hero:#0f4fa8;--onhero:#fff;--note:#8a5a00}
+@media(prefers-color-scheme:dark){:root{--bg:#101216;--card:#1b1e24;--ink:#e8ebf0;--muted:#a9b0bc;--line:#30343c;--link:#8db8f5;--hero:#173a6b;--onhero:#e8eef8;--note:#e0b45c}}
 *{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 system-ui,-apple-system,"Apple SD Gothic Neo","Noto Sans KR",sans-serif;word-break:keep-all;overflow-wrap:anywhere}
 header,main,footer{max-width:680px;margin:0 auto;padding:0 20px}
 header{display:flex;flex-wrap:wrap;gap:8px 24px;align-items:center;justify-content:space-between;padding-top:20px;padding-bottom:16px;border-bottom:1px solid var(--line)}
 .brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--ink);text-decoration:none}
-.seal{display:grid;place-items:center;width:30px;height:30px;border:2px solid var(--seal);border-radius:5px;color:var(--seal);font:700 17px/1 "Noto Serif KR","AppleMyungjo",serif}
+.seal{display:grid;place-items:center;width:32px;height:32px;border-radius:6px;background:var(--hero);color:var(--onhero);font:700 18px/1 "Noto Serif KR","AppleMyungjo",serif}
 nav{display:flex;flex-wrap:wrap;gap:4px 18px}
 nav a{padding:6px 0;font-size:16px;color:var(--muted);text-decoration:none}
 nav a[aria-current]{color:var(--ink);font-weight:700}
 a{color:var(--link)}
 h1{margin:36px 0 12px;font-size:28px;line-height:1.35;text-wrap:balance}
-h2{margin:36px 0 8px;font-size:20px;line-height:1.4}
+h2{margin:36px 0 10px;font-size:20px;line-height:1.4;scroll-margin-top:16px}
 p,ul,ol{margin:0 0 12px}
 ul,ol{padding-left:22px}
 li{margin-bottom:6px}
 li ol{margin:6px 0 0}
 .lead{font-size:18px;color:var(--muted)}
-table{width:100%;border-collapse:collapse;background:var(--card)}
-th,td{padding:12px;border:1px solid var(--line);text-align:left;vertical-align:top}
+.date{color:var(--muted);font-size:16px}
+.summary{list-style:none;margin:20px 0;padding:10px 20px;border-radius:20px;background:var(--hero);color:var(--onhero);font-weight:600}
+.summary li{display:flex;gap:12px;margin:0;padding:9px 0}
+.summary li::before{content:"✓"}
+.jump{gap:8px}
+.jump a{padding:9px 16px;border-radius:999px;background:var(--card);color:var(--link)}
+.card{border-radius:16px;background:var(--card);overflow:hidden}
+.card p{margin:0 0 0 18px;padding:14px 18px 14px 0;color:var(--muted)}
+.card p:only-child,.card p:not(:has(b)){color:var(--ink)}
+.card p+p{border-top:1px solid var(--line)}
+.card b{color:var(--ink)}
+table{width:100%;border-collapse:collapse;border-radius:16px;background:var(--card);overflow:hidden}
+th,td{padding:14px 18px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{font-size:16px;color:var(--muted)}
 td:first-child{width:46%}
 aside{margin-top:24px;padding:14px 16px;border:1px solid var(--note);border-radius:12px;color:var(--note)}
